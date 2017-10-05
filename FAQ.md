@@ -12,7 +12,7 @@ No, Gaucho was designed to speed up manual tasks, while Gaucho has a great stabi
 You can, however, use Gaucho for all the development process, including launching automatic deployments (e.g. running ansible).
 
 ### Is Gaucho free?
-Yes, Gaucho is completely free as in beer and freedom, is an open-source project under the [GPL-3.0 license]((https://github.com/angrykoala/gaucho/blob/master/LICENSE) and you can use it for free, forever.
+Yes, Gaucho is completely free as in beer and freedom, is an open-source project under the [GPL-3.0 license](https://github.com/angrykoala/gaucho/blob/master/LICENSE) and you can use it for free, forever.
 
 ### How can I contribute to the project?
 Out project is Open-Source, so you can easily read and modify the code, before contributing, please read the [contributors guide](https://github.com/angrykoala/gaucho/blob/master/CONTRIBUTING.md). If you are a software developer, student, or simply code for fun, please don't hesitate on tinkering with the code and asking if you want to help with one of the issues.
