@@ -1,6 +1,8 @@
-Welcome to the gaucho wiki!
+Welcome to Gaucho wiki!
 
 Here you'll find some information about Gaucho and the Official Guide
+
+### Table of Content
 
 * **Guides**
     * [How to Update Gaucho](https://github.com/angrykoala/gaucho/wiki/How-to-update-Gaucho)
