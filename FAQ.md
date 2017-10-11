@@ -19,6 +19,13 @@ Out project is Open-Source, so you can easily read and modify the code, before c
 
 Even if you don't know or don't have the time to code, there are several ways to contribute, creating an issue with bug reports or ideas, helping with the documentation and text, helping with the graphical design of the application, or simply by starring the project in GitHub or telling other people about it. Just for using Gaucho you are already helping the project.
 
+### I have a problem/proposal, what do I do?
+If you have an issue with Gaucho, please refer to the [Common Issues](https://github.com/angrykoala/gaucho/wiki/Common-Issues) page in this wiki, where several issues and solutions are already discussed.
+
+If your problem is not in this page, you can check the [issues](https://github.com/angrykoala/gaucho/issues), both opened and closed, to see if anyone else encountered the same problem or had the same proposal. If so, you can comment it with extra details, or show that you agree with the issue using a reaction :+1: (please, avoid comments without new information)
+
+If you problem or idea is not among the issues, feel free to create a new issue with all the details of your problem or proposal after checking the [contributors guideline](https://github.com/angrykoala/gaucho/blob/master/CONTRIBUTING.md)
+
 ### Why use Gaucho instead of a script for all my tasks?
 While scripts are an essential part of being efficient as a developer, a script can automate several tasks, but it doesn't allow you to stop/restart individual tasks or have basic monitoring of them.
 
