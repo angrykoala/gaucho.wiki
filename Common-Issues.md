@@ -6,8 +6,18 @@ Problems that may appear while running the automatic tests
 * **Solution**: Run `istanbul cover node_modules/mocha/bin/_mocha -- -R spec` instead
 
 ## Building
-Some problems while running `npm run dist` are already documented in the [official documentation of electron-builder](https://github.com/electron-userland/electron-builder/blob/master/docs/multi-platform-build.md#linux), but some others were found:
+Some problems that may happen while executing `npm run dist`:
+
+### Error while building deb: spawn icn2png		
+* **Problem**: While building, the process fails with the message `Unhandled rejection Error: Exit code: ENOENT. spawn icns2png ENOENT`		
+* **Solution**: Install `icnsutils` and `graphicsmagick`		
+		
+### Error building rpm: Missing 'rpmbuild'		
+* **Problem**: Message `Need executable 'rpmbuild' to convert dir to rpm` while building with rpm		
+* **Solution**: Install `rpm` package
 
 ### Error with module rabin-bindings
 * **Problem**: Error: `The module '/home/andrew/Git/gaucho/node_modules/rabin-bindings/build/Release/rabin-bindings.node' was compiled against a different Node.js version`
 * **Solution**: Remove `node_modules` folder and execute `npm install`
+
+Other problems can be found documented in the [official documentation of electron-builder](https://github.com/electron-userland/electron-builder/blob/master/docs/multi-platform-build.md#linux)
