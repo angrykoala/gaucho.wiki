@@ -29,7 +29,7 @@ If you problem or idea is not among the issues, feel free to create a new issue 
 ### Why use Gaucho instead of a script for all my tasks?
 While scripts are an essential part of being efficient as a developer, a script can automate several tasks, but it doesn't allow you to stop/restart individual tasks or have basic monitoring of them.
 
-### What does Gaucho means and what is the logo?
+### What does Gaucho mean and what is the logo?
 You can check the [Wikipedia page](https://en.wikipedia.org/wiki/Gaucho), the logo is based on a [mate](https://en.wikipedia.org/wiki/Mate_(beverage))
 
 
