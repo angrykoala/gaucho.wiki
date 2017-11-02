@@ -20,4 +20,4 @@ Some problems that may happen while executing `npm run dist`:
 * **Problem**: Error: `The module '/home/andrew/Git/gaucho/node_modules/rabin-bindings/build/Release/rabin-bindings.node' was compiled against a different Node.js version`
 * **Solution**: Remove `node_modules` folder and execute `npm install`
 
-Other problems can be found documented in the [official documentation of electron-builder](https://github.com/electron-userland/electron-builder/blob/master/docs/multi-platform-build.md#linux)
+Other building problems can be found documented in the [official documentation of electron-builder](https://github.com/electron-userland/electron-builder/blob/master/docs/multi-platform-build.md#linux)
