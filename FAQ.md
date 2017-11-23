@@ -7,9 +7,9 @@ Gaucho Task launcher is a simple, graphical, and configurable task launcher. It 
 It was created to improve efficiency when manually running tasks, such as tests, executing servers or launching scripts. With Gaucho you don't need dozens of windows or terminals, as you can have all your tasks in one place. It can also be used as a custom menu.
 
 ### Is Gaucho suitable for managing my server/production environment?
-No, Gaucho was designed to speed up manual tasks, while Gaucho has a great stability, it is not guaranteed that it will work properly in a production environment. The fact that Gaucho is a graphical application should already hint that it is not designed to be deployed in servers.
+No, Gaucho was designed to speed up manual tasks, while Gaucho is quite stable when running tasks, it is not guaranteed that it will work properly in a production environment. The fact that Gaucho is a graphical application should already hint that it is not designed to be deployed in servers.
 
-You can, however, use Gaucho for all the development process, including launching automatic deployments (e.g. running ansible).
+You can, however, use Gaucho for all the development process, including launching automatic deployments (e.g. running ansible or creating docker containers).
 
 ### Is Gaucho free?
 Yes, Gaucho is completely free as in beer and freedom, is an open-source project under the [GPL-3.0 license](https://github.com/angrykoala/gaucho/blob/master/LICENSE) and you can use it for free, forever.
