@@ -1,6 +1,6 @@
 Welcome to Gaucho wiki!
 
-Here you'll find some information about Gaucho and the Official Guide
+Here you'll find some information about Gaucho
 
 ### Table of Content
 
