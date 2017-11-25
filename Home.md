@@ -6,8 +6,9 @@ Here you'll find some information about Gaucho
 
 * **Guides**
     * [Using Gaucho](https://github.com/angrykoala/gaucho/wiki/Using-Gaucho)
-    * [Development Instructions](https://github.com/angrykoala/gaucho/wiki/Development-Instructions)
     * [How to Update Gaucho](https://github.com/angrykoala/gaucho/wiki/How-to-update-Gaucho)
+* **[Gaucho Development](https://github.com/angrykoala/gaucho/wiki/Development-Instructions)**
+    * [Gaucho Architecture](https://github.com/angrykoala/gaucho/wiki/Gaucho-overall-design)
 * [FAQ](https://github.com/angrykoala/gaucho/wiki/FAQ)
     * [Common Issues](https://github.com/angrykoala/gaucho/wiki/Common-Issues)
 * [License](https://github.com/angrykoala/gaucho/wiki/License)
