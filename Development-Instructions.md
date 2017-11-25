@@ -12,3 +12,8 @@ Clone/download source code from the github repo. Make sure you have _node_ and _
 4. `npm run dist-all` to build and package _gaucho_ for all supported architectures and platforms.
 5. `npm test` to run the automated tests.
     * Please, ensure the tests are passing before creating a pull requests. Add tests for your changes.
+
+
+### Related Links
+* [Common Issues](https://github.com/angrykoala/gaucho/wiki/Common-Issues)
+* [Gaucho Architecture](https://github.com/angrykoala/gaucho/wiki/Gaucho-overall-design)
