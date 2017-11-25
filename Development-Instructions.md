@@ -15,5 +15,5 @@ Clone/download source code from the github repo. Make sure you have _node_ and _
 
 
 ### Related Links
-* [Common Issues](https://github.com/angrykoala/gaucho/wiki/Common-Issues)
 * [Gaucho Architecture](https://github.com/angrykoala/gaucho/wiki/Gaucho-overall-design)
+
