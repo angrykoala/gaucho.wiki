@@ -5,6 +5,10 @@ Problems that may appear while running the automatic tests
 * **Problem**: Message `No coverage information was collected, exit without writing coverage information` appears while trying to run `npm test`
 * **Solution**: Run `istanbul cover node_modules/mocha/bin/_mocha -- -R spec` instead
 
+### SyntaxError: Unexpected token
+* **Problem**: Executing tests or running Gaucho will fail with an error `SyntaxError: Unexpected token...`
+* **Solution**: Make sure you are running Gaucho with a supported node version (8.9.3 or higher)
+
 ## Building
 Some problems that may happen while executing `npm run dist`:
 
