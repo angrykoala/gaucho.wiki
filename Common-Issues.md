@@ -28,4 +28,8 @@ Some problems that may happen while executing `npm run dist`:
 * **Problem**: Trying to build for Pacman throws `Error: Exit code: 1. Command failed`
 * **Solution**: Install `bsdtar` package
 
+### Cannot check wine version
+* **Problem**: While building for windows `Error: Exit code: ENOENT. spawn wine ENOENT`
+* **Solution**: If you are in Linux or Mac, install [wine](https://www.winehq.org/)
+
 Other building problems can be found documented in the [official documentation of electron-builder](https://github.com/electron-userland/electron-builder/blob/master/docs/multi-platform-build.md#linux)
